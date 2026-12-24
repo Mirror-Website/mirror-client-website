@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080c12">
+  <meta name="description" content="Watch the Mirror Client introduction and follow development updates.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Mirror Client — Trailer &amp; Updates">
+  <meta property="og:description" content="Watch the Mirror Client introduction and follow development updates.">
+  <meta property="og:image" content="assets/trailer-poster.jpg">
+  <title>Mirror Client — Trailer &amp; Updates</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+  <header class="site-header">
+  <a class="brand" href="index.html" aria-label="Mirror Client home">
+    <span class="brand-mark">M</span>
+    <span class="brand-name">MIRROR<span>CLIENT</span></span>
+  </a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false" aria-controls="mainNav">
+    <span></span><span></span>
+  </button>
+  <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+      <a href="rust.html">Rust Client</a>
+      <a href="launcher.html">Minecraft Launcher</a>
+      <a href="updates.html" aria-current="page">Trailer & Updates</a>
+      <a href="support.html">Support</a>
+  </nav>
+  <a class="header-cta" href="https://discord.gg/wmbf2F4DCH" target="_blank" rel="noopener noreferrer">Join Discord <span aria-hidden="true">↗</span></a>
+</header>
+  <main>
+
+    <section class="subpage-intro section-wrap">
+      <div class="eyebrow"><span class="status-dot"></span> MIRROR CLIENT / MEDIA</div>
+      <h1>Trailer & <span>Updates.</span></h1>
+      <p>Watch the latest Mirror Client introduction and follow the project's development through the community.</p>
+    </section>
+
+    <section class="trailer-section">
+      <div class="section-wrap">
+        <div class="section-heading">
+          <div class="eyebrow">OFFICIAL MIRROR PREVIEW</div>
+          <h2>Meet <span>Mirror.</span></h2>
+          <p>A short look at the launcher interface, its direction and ideas for the future.</p>
+        </div>
+        <div class="video-shell">
+          <video id="mirrorTrailer" controls playsinline preload="metadata" poster="assets/trailer-poster.jpg">
+            <source src="assets/mirror-trailer.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+          <div class="video-caption"><span class="video-caption-dot"></span> MIRROR CLIENT · INTRODUCTION VIDEO</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-wrap content-section">
+      <div class="section-heading">
+        <div class="eyebrow">WHAT'S NEXT</div>
+        <h2>Follow the <span>road ahead.</span></h2>
+        <p>Development notes and release news will be posted as the project progresses.</p>
+      </div>
+      <div class="status-grid">
+        <article class="status-card"><div class="feature-index">01 / DESKTOP</div><h3>Minecraft Launcher</h3><p>Improvements to instances, add-ons, account flows and launcher reliability.</p></article>
+        <article class="status-card"><div class="feature-index">02 / COMMUNITY</div><h3>Early feedback</h3><p>Community feedback will help prioritise fixes and improvements.</p></article>
+        <article class="status-card"><div class="feature-index">03 / RELEASE</div><h3>January 21, 2027</h3><p>The planned release date for Mirror. This date may change if more testing is needed.</p></article>
+      </div>
+    </section>
+
+    <section class="section-wrap support-cta">
+      <div class="eyebrow">GET THE LATEST NEWS</div>
+      <h2>Stay in the <span>loop.</span></h2>
+      <p>Join the Mirror Discord for development updates, announcements and beta information.</p>
+      <a class="button button-primary" href="https://discord.gg/wmbf2F4DCH" target="_blank" rel="noopener noreferrer">Join Mirror Discord <span aria-hidden="true">↗</span></a>
+    </section>
+
+  </main>
+  <footer class="site-footer">
+  <a class="brand footer-brand" href="index.html">
+    <span class="brand-mark">M</span>
+    <span class="brand-name">MIRROR<span>CLIENT</span></span>
+  </a>
+  <p>Independent client experiences. Built around your setup.</p>
+  <div class="footer-links">
+    <a href="rust.html">Rust</a>
+    <a href="launcher.html">Launcher</a>
+    <a href="updates.html">Updates</a>
+    <a href="support.html">Support</a>
+    <a href="https://discord.gg/wmbf2F4DCH" target="_blank" rel="noopener noreferrer">Discord ↗</a>
+  </div>
+  <small>© <span id="year">2026</span> Mirror Client. Not affiliated with Mojang or Microsoft.</small>
+</footer>
+  <script src="app.js" defer></script>
+</body>
+</html>

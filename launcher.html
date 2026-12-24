@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080c12">
+  <meta name="description" content="Explore the Mirror Minecraft Java launcher project, its interface previews and development status.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Mirror Minecraft Launcher — Features &amp; Development">
+  <meta property="og:description" content="Explore the Mirror Minecraft Java launcher project, its interface previews and development status.">
+  <meta property="og:image" content="assets/trailer-poster.jpg">
+  <title>Mirror Minecraft Launcher — Features &amp; Development</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+  <header class="site-header">
+  <a class="brand" href="index.html" aria-label="Mirror Client home">
+    <span class="brand-mark">M</span>
+    <span class="brand-name">MIRROR<span>CLIENT</span></span>
+  </a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false" aria-controls="mainNav">
+    <span></span><span></span>
+  </button>
+  <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+      <a href="rust.html">Rust Client</a>
+      <a href="launcher.html" aria-current="page">Minecraft Launcher</a>
+      <a href="updates.html">Trailer & Updates</a>
+      <a href="support.html">Support</a>
+  </nav>
+  <a class="header-cta" href="https://discord.gg/wmbf2F4DCH" target="_blank" rel="noopener noreferrer">Join Discord <span aria-hidden="true">↗</span></a>
+</header>
+  <main>
+
+    <section class="subpage-hero section-wrap">
+      <div class="subpage-copy">
+        <div class="eyebrow"><span class="status-dot"></span> MIRROR CLIENT / DESKTOP</div>
+        <h1>Your Minecraft.<br><span>Your setup.</span></h1>
+        <p class="hero-description">Mirror is an independent launcher project for Minecraft Java Edition, designed around a cleaner way to organise instances, add-ons and game settings.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="updates.html">Watch the trailer <span aria-hidden="true">▶</span></a>
+          <a class="button button-quiet" href="https://discord.gg/wmbf2F4DCH" target="_blank" rel="noopener noreferrer">Join the community ↗</a>
+        </div>
+        <span class="status-pill">IN DEVELOPMENT · NOT YET AVAILABLE</span>
+      </div>
+      <div class="rust-page-visual">
+        <div class="subpage-image-frame">
+          <img src="assets/home-preview.jpg" alt="Mirror Launcher home interface preview">
+        </div>
+      </div>
+    </section>
+
+    <section class="section-wrap content-section">
+      <div class="section-heading">
+        <div class="eyebrow">A CLOSER LOOK</div>
+        <h2>Everything in its <span>right place.</span></h2>
+        <p>These previews show the direction of the project. Features and screens may change before release.</p>
+      </div>
+      <div class="feature-grid launcher-feature-grid">
+        <article class="feature-card">
+          <div class="feature-text"><span class="feature-index">01 / HOME</span><h3>A focused home</h3><p>Keep your selected Minecraft setup easy to find and launch.</p></div>
+          <img src="assets/home-preview.jpg" alt="Mirror home screen preview" loading="lazy">
+        </article>
+        <article class="feature-card">
+          <div class="feature-text"><span class="feature-index">02 / INSTANCES</span><h3>Separate setups</h3><p>Organise different Minecraft versions and configurations in their own instances.</p></div>
+          <img src="assets/instances-preview.jpg" alt="Mirror instances preview" loading="lazy">
+        </article>
+        <article class="feature-card">
+          <div class="feature-text"><span class="feature-index">03 / ADD-ONS</span><h3>Modrinth in mind</h3><p>Explore a planned add-on experience for mods, resource packs, shaders, modpacks and datapacks.</p></div>
+          <img src="assets/addons-preview.jpg" alt="Mirror add-ons preview" loading="lazy">
+        </article>
+      </div>
+      <p class="preview-disclaimer">Images are interface previews from the Mirror development material. They are not a guarantee that every shown feature is currently implemented.</p>
+    </section>
+
+    <section class="section-wrap content-section">
+      <div class="section-heading">
+        <div class="eyebrow">DEVELOPMENT STATUS</div>
+        <h2>Made to <span>keep evolving.</span></h2>
+      </div>
+      <div class="status-grid">
+        <article class="status-card"><div class="feature-index">PLATFORM</div><h3>Desktop first</h3><p>The current project is focused on a desktop Minecraft Java launcher.</p></article>
+        <article class="status-card"><div class="feature-index">RELEASE</div><h3>Planned date</h3><p>January 21, 2027 is the planned release date, not a guarantee of availability.</p></article>
+        <article class="status-card"><div class="feature-index">TESTING</div><h3>Public build pending</h3><p>No public download is offered until a build is prepared and tested.</p></article>
+      </div>
+    </section>
+
+    <section class="section-wrap support-cta">
+      <div class="eyebrow">BE PART OF DEVELOPMENT</div>
+      <h2>Help shape <span>Mirror.</span></h2>
+      <p>Follow announcements, share feedback and keep up with the launcher as it develops.</p>
+      <a class="button button-primary" href="https://discord.gg/wmbf2F4DCH" target="_blank" rel="noopener noreferrer">Join Mirror Discord <span aria-hidden="true">↗</span></a>
+    </section>
+
+  </main>
+  <footer class="site-footer">
+  <a class="brand footer-brand" href="index.html">
+    <span class="brand-mark">M</span>
+    <span class="brand-name">MIRROR<span>CLIENT</span></span>
+  </a>
+  <p>Independent client experiences. Built around your setup.</p>
+  <div class="footer-links">
+    <a href="rust.html">Rust</a>
+    <a href="launcher.html">Launcher</a>
+    <a href="updates.html">Updates</a>
+    <a href="support.html">Support</a>
+    <a href="https://discord.gg/wmbf2F4DCH" target="_blank" rel="noopener noreferrer">Discord ↗</a>
+  </div>
+  <small>© <span id="year">2026</span> Mirror Client. Not affiliated with Mojang or Microsoft.</small>
+</footer>
+  <script src="app.js" defer></script>
+</body>
+</html>
